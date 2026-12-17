@@ -1,6 +1,6 @@
 # João Vitor Sydow
 
-Desenvolvedor Python Júnior com foco em **automação, engenharia de dados e desenvolvimento backend**.
+Desenvolvedor Python Pleno com foco em **automação, engenharia de dados e desenvolvimento backend**.
 
 Tenho experiência prática no desenvolvimento de automações corporativas, integração de sistemas via APIs REST, processamento de dados e construção de pipelines ETL. Atuei em ambientes corporativos desenvolvendo soluções voltadas à eficiência operacional e suporte à tomada de decisão.
 
